@@ -1,0 +1,120 @@
+* {
+    box-sizing: border-box;
+    font-family: "Segoe UI", system-ui, Arial, sans-serif;
+}
+
+body {
+    background: radial-gradient(circle at top, #111 0%, #090909 60%);
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #eaeaea;
+}
+
+/* Card */
+.login-box {
+    width: 350px;
+    background: linear-gradient(180deg, #151515, #0f0f0f);
+    padding: 34px;
+    border-radius: 16px;
+    text-align: center;
+    border: 1px solid #1f1f1f;
+    box-shadow:
+        0 30px 60px rgba(0,0,0,0.9),
+        inset 0 1px 0 rgba(255,255,255,0.03);
+    animation: fadeIn 0.6s ease-out;
+}
+
+/* Logo */
+.logo {
+    max-width: 110px;
+    margin-bottom: 20px;
+    opacity: 0.96;
+}
+
+/* Title */
+.login-box h1 {
+    font-size: 17px;
+    font-weight: 500;
+    margin-bottom: 24px;
+    color: #f1f1f1;
+}
+
+/* Inputs */
+.login-box input {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 14px;
+    background: #0b0b0b;
+    border: 1px solid #232323;
+    border-radius: 9px;
+    color: #ffffff;
+    font-size: 14px;
+    transition: all 0.2s ease;
+}
+
+.login-box input::placeholder {
+    color: #6f6f6f;
+}
+
+.login-box input:focus {
+    outline: none;
+    border-color: #3a3a3a;
+    background: #101010;
+    box-shadow: 0 0 0 2px rgba(255,255,255,0.03);
+}
+
+/* Button */
+.login-box button {
+    width: 100%;
+    padding: 13px;
+    background: linear-gradient(180deg, #000, #0d0d0d);
+    border: 1px solid #2a2a2a;
+    border-radius: 9px;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    margin-top: 6px;
+    transition: all 0.25s ease;
+}
+
+.login-box button:hover {
+    background: #111;
+    border-color: #444;
+    box-shadow: 0 0 18px rgba(255,255,255,0.06);
+    transform: translateY(-1px);
+}
+
+.login-box button:active {
+    transform: translateY(0);
+    box-shadow: none;
+}
+
+/* Link */
+.login-box a {
+    display: inline-block;
+    margin-top: 18px;
+    font-size: 13px;
+    color: #7d7d7d;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.login-box a:hover {
+    color: #ffffff;
+}
+
+/* Fade in */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
